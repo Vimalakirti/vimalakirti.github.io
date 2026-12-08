@@ -1,9 +1,13 @@
 ---
 ---
 
-@INPROCEEDINGS{9500338,  author={Chen, Bing-Jyue and Jian, Ting-Han and Lin, Tsung-Nan},  booktitle={ICC 2021 - IEEE International Conference on Communications},   title={B++: A High-Throughput Proof-of-Work based Blockchain with Eventual Consistency},   year={2021},  volume={},  number={},  pages={1-6},  abstract={Blockchain plays an important role in a variety of fields because it enables peers to cooperate with each other in a decentralized database. In Bitcoin-like protocols, each block is always mined by all miners, which implies a design philosophy that all transactions should be protected with the highest security. As a result, the throughput is bounded in these protocols. In real-world applications, the security requirement of transactions differs. Therefore, we present B++, a scalable blockchain structure, which breaks the limits of blockchain security so that B++ can distribute system resources efficiently to confirm transactions with different requirements. In our analysis, we show that B++ inherits eventual consistency in Bitcoin-like protocols. Moreover, our open-source simulation indicates that the throughput of B++ can be more than 100 times greater than that of baseline approaches; besides, the number of timeout transactions in B++ can decrease by up to 70% than that in a Bitcoin-like blockchain.},  keywords={},  doi={10.1109/ICC42927.2021.9500338},  ISSN={1938-1883},  month={June}, pdf = {https://ieeexplore.ieee.org/document/9500338}, preview={bpp.png}}
+@INPROCEEDINGS{9500338,
+  abbr = {ICC 2021},
+  past = {true},  author={Chen, Bing-Jyue and Jian, Ting-Han and Lin, Tsung-Nan},  booktitle={IEEE International Conference on Communications (ICC)},   title={B++: A High-Throughput Proof-of-Work based Blockchain with Eventual Consistency},   year={2021},  volume={},  number={},  pages={1-6},  abstract={Blockchain plays an important role in a variety of fields because it enables peers to cooperate with each other in a decentralized database. In Bitcoin-like protocols, each block is always mined by all miners, which implies a design philosophy that all transactions should be protected with the highest security. As a result, the throughput is bounded in these protocols. In real-world applications, the security requirement of transactions differs. Therefore, we present B++, a scalable blockchain structure, which breaks the limits of blockchain security so that B++ can distribute system resources efficiently to confirm transactions with different requirements. In our analysis, we show that B++ inherits eventual consistency in Bitcoin-like protocols. Moreover, our open-source simulation indicates that the throughput of B++ can be more than 100 times greater than that of baseline approaches; besides, the number of timeout transactions in B++ can decrease by up to 70% than that in a Bitcoin-like blockchain.},  keywords={},  doi={10.1109/ICC42927.2021.9500338},  ISSN={1938-1883},  month={June}, pdf = {https://ieeexplore.ieee.org/document/9500338}, preview={bpp.png}}
 
 @INPROCEEDINGS{10.1109/GLOBECOM46510.2021.9685398,
+  abbr = {GLOBECOM 2021},
+  past = {true},
 author = {Chen, Bing-Jyue and Liou, Wun-Cing and Shih, Hsing-Yu and Lin, Tsungnan},
 title = {DRAGON: Detection of Related Account Groups for Online Services with Uncertain Graphs},
 year = {2021},
@@ -11,7 +15,7 @@ publisher = {IEEE Press},
 url = {https://doi.org/10.1109/GLOBECOM46510.2021.9685398},
 doi = {10.1109/GLOBECOM46510.2021.9685398},
 abstract = {With the rising influence of current online services, it is important for service providers to discover related accounts because it helps detect suspicious account groups. Existing research on this topic mostly focuses on a variety of account behaviors. Little attention has been paid to relations among account identity, which unveils the relationship between accounts and real-world people. In this paper, we propose DRAGON for modeling an account identity network and detecting suspicious account groups among this network. To this end, identifiers for tracking physical devices are collected and uncertain graph is used for modeling uncertainty in the network. Within this network, a strategy for detecting suspicious account groups is also investigated in DRAGON. We evaluate DRAGON using a real-world dataset. The results indicate that DRAGON achieves a 280% improvement in precision and 150% improvement in recall compared to a binary classifier.},
-booktitle = {2021 IEEE Global Communications Conference (GLOBECOM)},
+booktitle = {IEEE Global Communications Conference (GLOBECOM)},
 location = {Madrid, Spain},
 pdf = {https://ieeexplore.ieee.org/document/9685398},
 month = {December},
@@ -19,6 +23,8 @@ preview={dragon.png}
 }
 
 @INPROCEEDINGS{user_recommendation,
+  abbr = {CIKM 2022},
+  past = {true},
 author = {Chen, Bing-Jyue and Yang, De-Nian},
 title = {User Recommendation in Social Metaverse with VR},
 year = {2022},
@@ -47,6 +53,8 @@ preview={rec_metaverse.png},
 }
 
 @INPROCEEDINGS{im,
+  abbr = {CIKM 2022},
+  past = {true},
 author = {Styczen, Maciej and Chen, Bing-Jyue and Teng, Ya-Wen and Pignolet, Yvonne-Anne and Chen, Lydia and Yang, De-Nian},
 title = {Targeted Influence with Community and Gender-Aware Seeding},
 year = {2022},
@@ -59,6 +67,8 @@ pdf={https://dl.acm.org/doi/abs/10.1145/3511808.3557708},
 }
 
 @inproceedings{icde24,
+  abbr = {ICDE 2024},
+  past = {true},
   author          = {Chen, Bing-Jyue and Ho, Chiok Yew and Yang, De-Nian},
   booktitle       = {IEEE International Conference on Data Engineering (IEEE ICDE)},
   title           = {AFTER: Adaptive Friend Discovery for Temporal-spatial and Social-aware XR},
@@ -71,6 +81,7 @@ pdf={https://dl.acm.org/doi/abs/10.1145/3511808.3557708},
 }
 
 @inproceedings{eurosys24,
+  abbr = {EuroSys 2024},
   author          = {Chen, Bing-Jyue and Waiwitlikhit, Suppakit and Stoica, Ion and Kang, Daniel},
   booktitle       = {Proceedings of the Nineteenth European Conference on Computer Systems (EuroSys)},
   title           = {ZKML: An Optimizing System for ML Inference in Zero-Knowledge Proofs},
@@ -79,13 +90,16 @@ pdf={https://dl.acm.org/doi/abs/10.1145/3511808.3557708},
   abstract        = {
     Machine learning (ML) is increasingly used behind closed systems and APIs to make important decisions. For example, social media uses ML-based recommendation algorithms to decide what to show users, and millions of people pay to use ChatGPT for information every day. Because ML is deployed behind these closed systems, there are increasing calls for transparency, such as releasing model weights. However, these service providers have legitimate reasons not to release this information, including for privacy and trade secrets. To bridge this gap, recent work has proposed using zero-knowledge proofs (specifically a form called ZK-SNARKs) for certifying computation with private models but has only been applied to unrealistically small models. In this work, we present the first framework, ZKML, to produce ZK-SNARKs for realistic ML models, including state-of-the-art vision models, a distilled GPT-2, and the ML model powering Twitter's recommendations. We accomplish this by designing an optimizing compiler from TensorFlow to circuits in the halo2 ZK-SNARK proving system. There are many equivalent ways to implement the same operations within ZK-SNARK circuits, and these design choices can affect performance by 24×. To efficiently compile ML models, ZKML contains two parts: gadgets (efficient constraints for low-level operations) and an optimizer to decide how to lay out the gadgets within a circuit. Combined, these optimizations enable proving on a wider range of models, faster proving, faster verification, and smaller proofs compared to prior work.
   },
-  preview={zkml.png},
-  selected={true}
+  pdf = {https://dl.acm.org/doi/10.1145/3627703.3650088},
+  code = {https://github.com/uiuc-kang-lab/zkml/tree/main},
+  blog = {https://medium.com/@danieldkang/open-sourcing-zkml-trustless-machine-learning-for-all-f5ee1dbf2499},
+  preview={zkml.png}
 }
 
 @inproceedings{ccs26,
   author          = {Chen, Bing-Jyue and Tang, Lilia and Kang, Daniel},
   booktitle       = {Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (CCS)},
+  abbr            = {CCS 2026},
   title           = {zkTransformer: Scalable Zero-Knowledge Proofs for LLM Inference via Einsum Arithmetization and Structured Exponentiation Lookups},
   year            = {2026},
   month           = {November},
@@ -101,18 +115,22 @@ pdf={https://dl.acm.org/doi/abs/10.1145/3511808.3557708},
 @inproceedings{usenix27,
   author          = {Chen, Bing-Jyue and Ding, Stephanie and Cheng, Robin and Lee, Erika and Kang, Daniel},
   booktitle       = {USENIX Security Symposium},
+  abbr            = {USENIX Security 2027},
   title           = {SoK: Attested Code, Unattested Behavior: Soundness Gaps in TEE-Based Attestation for AI Inference},
   year            = {2027},
   month           = {August},
   abstract        = {
     Remote language model services require users to trust that each model output comes from the model and settings it advertised on the input the user submitted. Recent attested inference systems built on trusted execution environment (TEEs) aim to turn this trust into checkable evidence by running inference in secure hardware and producing cryptographically-verifiable proof of the inference. However, for the systems to be sound, it is necessary that every output-determining property is covered by the evidence and the verifier also checks all of these properties. We audited six real-world TEE-based attestation systems for AI inference and found that this rarely holds in practice: each audited system contains at least one soundness gap. We systematize these gaps with an attestation lifecycle model and a taxonomy of nine failure classes. We demonstrate their practical relevance by constructing eighteen proof-of-concept executable witnesses against the audited systems, showing how these gaps may be exploited by a dishonest prover to return an output that differs from their advertised inference. We disclosed every finding to the affected vendors, all of which have shipped or committed to fixes. From these findings, we additionally derive six design principles as recommendations for future attested inference systems. An attested AI inference system is sound only when its evidence binds and its verifier checks the complete output-determining execution trace.
   },
-  note            = {A short version appeared at the HAIPS Workshop @ COLM 2026},
-  code            = {https://github.com/Vimalakirti/TEE_AI_soundness},
+  note            = {Short version at HAIPS @ COLM 2026},
+  workshop_pdf    = {https://github.com/uiuc-kang-lab/TEE_Audit_Poster/blob/main/TEE_audit_paper.pdf},
+  code            = {https://zenodo.org/records/24910058},
+  blog            = {https://ddkang.substack.com/p/how-ai-providers-can-cheat-while},
   selected        = {true}
 }
 
 @inproceedings{eurosys27,
+  abbr = {EuroSys 2027},
   author          = {Chen, Bing-Jyue and Tang, Lilia and Kang, Daniel},
   booktitle       = {Proceedings of the European Conference on Computer Systems (EuroSys)},
   title           = {ZKTorch: Compiling ML Inference to Zero-Knowledge Proofs via Parallel Proof Accumulation},
@@ -123,6 +141,5 @@ pdf={https://dl.acm.org/doi/abs/10.1145/3511808.3557708},
   },
   arxiv           = {2507.07031},
   code            = {https://github.com/uiuc-kang-lab/zk-torch},
-  blog            = {https://ddkang.substack.com/p/zktorch-open-sourcing-the-first-universal},
-  selected        = {true}
+  blog            = {https://ddkang.substack.com/p/zktorch-open-sourcing-the-first-universal}
 }
