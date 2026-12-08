@@ -768,3 +768,14 @@ html.transition *:after {
   color: var(--global-text-color-light);
   white-space: nowrap;
 }
+
+svg.x-logo {
+  height: 0.85em;
+  width: 0.85em;
+  fill: var(--global-text-color);
+  vertical-align: -0.05em;
+  transition: fill 0.2s ease-in-out;
+}
+a:hover svg.x-logo {
+  fill: var(--global-theme-color);
+}
