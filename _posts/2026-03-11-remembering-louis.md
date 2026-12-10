@@ -3,6 +3,7 @@ layout: post
 title: Remembering Louis
 date: 2026-03-11 12:00:00-0500
 description: A tribute to my best friend
+thumbnail: /assets/img/blog/thumb_louis.jpg
 ---
 
 <div style="text-align: center;">

@@ -779,3 +779,113 @@ svg.x-logo {
 a:hover svg.x-logo {
   fill: var(--global-theme-color);
 }
+
+// Blog index
+.blog-index {
+  .blog-hero {
+    position: relative;
+    height: 210px;
+    margin: 0 0 2rem;
+    background-color: var(--global-bg-color);
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    background-position: right center;
+    display: flex;
+    align-items: center;
+    // Fade the artwork into the page so there is no visible edge
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 85%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 85%, transparent 100%);
+  }
+  .blog-hero-text {
+    max-width: 60%;
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 300;
+      letter-spacing: 0.01em;
+      color: var(--global-text-color);
+      margin-bottom: 0.6rem;
+    }
+    .blog-hero-rule {
+      display: block;
+      width: 44px;
+      height: 2px;
+      background-color: var(--global-theme-color);
+      margin-bottom: 0.75rem;
+    }
+    p {
+      margin: 0;
+      color: var(--global-text-color-light);
+      font-size: 1.05rem;
+    }
+  }
+
+  .blog-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    li {
+      margin-bottom: 1.25rem;
+    }
+  }
+  a.blog-card {
+    display: flex;
+    align-items: stretch;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    overflow: hidden;
+    color: var(--global-text-color);
+    background-color: var(--global-card-bg-color);
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+    &:hover {
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      transform: translateY(-1px);
+      .blog-card-title {
+        color: var(--global-theme-color);
+      }
+    }
+  }
+  .blog-card-body {
+    flex: 1;
+    padding: 1.25rem 1.5rem;
+    min-width: 0;
+  }
+  .blog-card-meta {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.4rem;
+  }
+  .blog-card-title {
+    font-size: 1.35rem;
+    font-weight: 400;
+    margin-bottom: 0.35rem;
+    transition: color 0.15s ease;
+  }
+  .blog-card-desc {
+    margin: 0;
+    color: var(--global-text-color-light);
+  }
+  .blog-card-thumb {
+    flex: 0 0 220px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  @media (max-width: 576px) {
+    .blog-hero {
+      height: 150px;
+      background-size: auto 85%;
+      background-position: right center;
+    }
+    .blog-hero-text {
+      max-width: 62%;
+      h1 { font-size: 2.1rem; }
+    }
+    a.blog-card {
+      flex-direction: column-reverse;
+    }
+    .blog-card-thumb {
+      flex-basis: 160px;
+    }
+  }
+}

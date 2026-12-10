@@ -3,6 +3,7 @@ layout: post
 title: Invited Talk at AViD Workshop 2026
 date: 2026-05-17 10:00:00-0400
 description: Efficient Zero-Knowledge Proofs for AI Inference
+thumbnail: /assets/img/blog/thumb_avid.jpg
 ---
 
 I gave an invited talk on **Efficient Zero-Knowledge Proofs for AI Inference** at the [AViD (Assurance & Verification of AI Development) Workshop](https://www.far.ai/news/avid-workshop-2026), organized by FAR.AI, Center for AI Safety, and Longview Philanthropy on May 17, 2026.
